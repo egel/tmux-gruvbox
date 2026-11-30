@@ -3,7 +3,7 @@
     <h1>Gruvbox theme for Tmux</h1>
 </div>
 
-Theme with 'retro groove' flavor for [Tmux][github-tmux], based on Pavel Pertsev's [gruvbox colorscheme][github-grovbox] and inspired by work of [Gordon Chiam](https://gist.github.com/gchiam/4606522f513cc64b79ce). Subthemes switching inspired by [tmux-color-solarized][github-seebi-tmux-color-solarized].
+Theme with 'retro groove' flavor for [Tmux][github-tmux], based on Pavel Pertsev's [gruvbox colorscheme][github-grovbox] and inspired by work of [Gordon Chiam](https://gist.github.com/gchiam/4606522f513cc64b79ce). Sub-themes switching inspired by [tmux-color-solarized][github-seebi-tmux-color-solarized].
 
 <!--
   Using HTML table instead default markdown tables as provide it provide
@@ -11,9 +11,9 @@ Theme with 'retro groove' flavor for [Tmux][github-tmux], based on Pavel Pertsev
 -->
 
 <div align="center">
-  <a href="https://i.imgur.com/uGyGwlC.png" target="_blank" title="Grovbox dark and light themes for Tmux">
+  <a href="https://i.imgur.com/uGyGwlC.png" target="_blank" title="Retro Groove dark and light themes for Tmux">
     <img src="https://i.imgur.com/p6lUnzb.png"
-      title="Grovbox dark and light themes for Tmux"
+      title="Retro Groove dark and light themes for Tmux"
       width="100%"
       height="auto"
       style="max-width: 800px; text-align: center; border-radius: 12px; overflow:hidden;"
