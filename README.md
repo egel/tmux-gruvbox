@@ -46,9 +46,6 @@ set -g @tmux-gruvbox 'dark' # or 'dark256', 'light', 'light256'
 
 Hit `prefix + I` to fetch the plugin and source it. Your Tmux should be updated with the theme at this point.
 
-> [!NOTE]
-> If you used v1 before and interested to adapt to v2 use this [Migration Guide from v1 to v2][docs-migration-guide-from-v1-to-v2].
-
 ### Install manually
 
 > [!TIP]
@@ -70,6 +67,43 @@ Hit `prefix + I` to fetch the plugin and source it. Your Tmux should be updated 
     # set desired options...
     set -g @tmux-gruvbox 'dark' # or 'dark256', 'light', 'light256'
     ```
+
+## Tmux version compatibility
+
+Tmux evolves and theme rendering changes between releases. To keep this theme simple
+and predictable, **each theme major version targets one tmux range**. There is
+intentionally **no version switcher inside the theme** - pick the theme version that
+matches your tmux and pin it.
+
+| Theme version | Tmux range | Status           |
+| :-----------: | :--------: | :--------------- |
+|      v1       | 2.9 - 3.1  | Frozen           |
+|      v2       | 3.2 - 3.5  | Current (Frozen) |
+|      v3       |    3.6+    | Latest / planned |
+
+The **latest theme version always targets the most modern tmux**. If a new tmux
+release breaks rendering, this theme is not patched to support both - instead a new
+major version is released with the updated range, and the previous one is frozen.
+If something looks off after a tmux upgrade, pin the theme version matching your
+tmux range until you are ready to migrate.
+
+### Pinning a version with TPM
+
+By default `@plugin 'egel/tmux-gruvbox'` follows `main`, which always holds the
+latest major version. To stay on an older version, pin a release tag:
+
+```bash
+# ~/.tmux.conf
+
+# latest (main)
+set -g @plugin 'egel/tmux-gruvbox'
+
+# pin to v2 while on tmux 3.3 - 3.5
+set -g @plugin 'egel/tmux-gruvbox v2.1.0'
+```
+
+> [!NOTE]
+> If you used v1 before and interested to adapt to v2 use this [Migration Guide from v1 to v2][docs-migration-guide-from-v1-to-v2].
 
 ## Configuration options
 
