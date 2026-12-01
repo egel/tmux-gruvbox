@@ -6,8 +6,8 @@
 Theme with 'retro groove' flavor for [Tmux][github-tmux], based on Pavel Pertsev's [gruvbox colorscheme][github-grovbox] and inspired by work of [Gordon Chiam](https://gist.github.com/gchiam/4606522f513cc64b79ce). Sub-themes switching inspired by [tmux-color-solarized][github-seebi-tmux-color-solarized].
 
 <!--
-  Using HTML table instead default markdown tables as provide it provide
-  much better code readability especially for long columns.
+  Using HTML tables instead of default markdown tables, as it provides
+  much better code readability, especially for long columns.
 -->
 
 <div align="center">
@@ -28,7 +28,7 @@ Theme with 'retro groove' flavor for [Tmux][github-tmux], based on Pavel Pertsev
 
 ### Install via [TPM][github-tpm] (recommended)
 
-Add plugin at the top list of TPM plugins list in `.tmux.conf` and select desired theme.
+Add the plugin at the top of the TPM plugins list in `.tmux.conf` and select the desired theme.
 
 ```bash
 # ~/.tmux.conf
@@ -49,16 +49,16 @@ Hit `prefix + I` to fetch the plugin and source it. Your Tmux should be updated 
 ### Install manually
 
 > [!TIP]
-> If you do not have github account [download](https://github.com/egel/tmux-gruvbox/archive/refs/heads/main.zip) it and unzip.
+> If you do not have a GitHub account, [download](https://github.com/egel/tmux-gruvbox/archive/refs/heads/main.zip) it and unzip.
 
-1.  Clone the project to desired location
+1.  Clone the project to a desired location
 
     ```bash
     cd ~/projects/
     git clone ...
     ```
 
-1.  Add theme at to top of your `~/.tmux.conf` config.
+1.  Add the theme at the top of your `~/.tmux.conf` config.
 
     ```bash
     # ~/.tmux.conf
@@ -70,27 +70,22 @@ Hit `prefix + I` to fetch the plugin and source it. Your Tmux should be updated 
 
 ## Tmux version compatibility
 
-Tmux evolves and theme rendering changes between releases. To keep this theme simple
-and predictable, **each theme major version targets one tmux range**. There is
-intentionally **no version switcher inside the theme** - pick the theme version that
-matches your tmux and pin it.
+Tmux evolves and theme rendering changes between releases. To keep this theme simple and predictable, **each theme major version targets a particular tmux range**. There is
+intentionally **no version switcher inside the theme** - pick the theme version that matches your tmux and pin it. For example, if you are using the latest tmux version, try using also the latest version of the theme.
 
 | Theme version | Tmux range | Status           |
 | :-----------: | :--------: | :--------------- |
-|      v1       | 2.9 - 3.1  | Frozen           |
-|      v2       | 3.2 - 3.5  | Current (Frozen) |
+|     [v1]      | 2.9 - 3.1  | Frozen           |
+|     [v2]      | 3.2 - 3.5  | Current (Frozen) |
 |      v3       |    3.6+    | Latest / planned |
 
-The **latest theme version always targets the most modern tmux**. If a new tmux
-release breaks rendering, this theme is not patched to support both - instead a new
-major version is released with the updated range, and the previous one is frozen.
-If something looks off after a tmux upgrade, pin the theme version matching your
-tmux range until you are ready to migrate.
+The **latest theme version always targets the most modern tmux**. If a new tmux release breaks rendering, this theme is not meant to be patched to support both - instead a new
+major version is released with the updated range, and the previous one is frozen (with possible bugfixes).
+If something looks off after a tmux upgrade, pin the theme version matching your tmux range until you are ready to migrate.
 
 ### Pinning a version with TPM
 
-By default `@plugin 'egel/tmux-gruvbox'` follows `main`, which always holds the
-latest major version. To stay on an older version, pin a release tag:
+By default `@plugin 'egel/tmux-gruvbox'` follows `main`, which always holds the latest major version. To stay on an older version, pin a release tag:
 
 ```bash
 # ~/.tmux.conf
@@ -98,19 +93,19 @@ latest major version. To stay on an older version, pin a release tag:
 # latest (main)
 set -g @plugin 'egel/tmux-gruvbox'
 
-# pin to v2 while on tmux 3.3 - 3.5
+# pin to v2 while on tmux 3.2 - 3.5
 set -g @plugin 'egel/tmux-gruvbox v2.1.0'
 ```
 
 > [!NOTE]
-> If you used v1 before and interested to adapt to v2 use this [Migration Guide from v1 to v2][docs-migration-guide-from-v1-to-v2].
+> If you used v1 before and are interested in adapting to v2, use this [Migration Guide from v1 to v2][docs-migration-guide-from-v1-to-v2].
 
 ## Configuration options
 
 <div align="center">
-  <a href="https://i.imgur.com/tO5Y1NN.png" target="_blank" title="Grovbox dark and light themes configuration sections">
+  <a href="https://i.imgur.com/tO5Y1NN.png" target="_blank" title="Retro Groove dark and light themes configuration sections">
     <img src="https://i.imgur.com/x4tkeU7.png"
-         title="Grovbox dark and light themes configuration sections"
+         title="Retro Groove box dark and light themes configuration sections"
          width="100%"
          height="auto"
          style="max-width: 800px; text-align: center; border-radius: 12px; overflow:hidden;"
@@ -134,10 +129,10 @@ set -g @tmux-gruvbox 'dark' # dark256, light, light256
 ```
 
 > [!TIP]
-> Each terminal emulator can behave bit differently regarding displaying colors.
-> If you have some problems see
+> Each terminal emulator can behave a bit differently regarding displaying colors.
+> If you have some problems, see
 > [True Color (24-bit) and italics with alacritty + tmux + vim (neovim)][github-gist-andersevenrud-alacritty-tmux-vim-truecolor]
-> where there is great wisdom how to adjust terminal, especially when used
+> where there is great wisdom on how to adjust the terminal, especially when using
 > alacritty and tmux.
 
 ### Transparent status-bar
@@ -161,7 +156,7 @@ set -g @tmux-gruvbox-left-status-a '#S' # tmux's session name
 
 - default value: `'%Y-%m-%d'`
 
-This section is customizable for user, and by default contains current date.
+This section is customizable for the user, and by default contains the current date.
 
 ```bash
 # set date in US notation
@@ -174,14 +169,14 @@ set -g @tmux-gruvbox-right-status-x '%d.%m.%Y' # e.g.: 30.01.2024
 ```
 
 > [!TIP]
-> Some user may have problem with displaying dates in desired format, if this
-> case for you try using double percent `%%`
+> Some users may have problems with displaying dates in a desired format; if this
+> is the case for you, try using double percent `%%`
 
 ### Right Status (Section Y)
 
 - default value: `'%H:%M'`
 
-This section is customizable for user, and by default contains current time.
+This section is customizable for the user, and by default contains the current time.
 
 ```bash
 # set US time format
@@ -192,7 +187,7 @@ set -g @tmux-gruvbox-right-status-y '%I:%M %p' # 09:54 PM
 
 - default value: `'#h'` (hostname)
 
-This section is customizable for user, and by default contains hostname.
+This section is customizable for the user, and by default contains the hostname.
 
 ```bash
 # display hostname and enhance section with other plugin
@@ -208,14 +203,14 @@ set -g @tmux-gruvbox-right-status-z '#h #{tmux_mode_indicator}'
 
 To run project locally:
 
-1.  clone the repository to desired place
+1.  Clone the repository to a desired place
 
     ```bash
     cd $HOME/projects/
     git clone ...
     ```
 
-1.  create a symlink to the cloned repository (best in the standard [TPM][github-tpm] plugin directory):
+1.  Create a symlink to the cloned repository (best in the standard [TPM][github-tpm] plugin directory):
 
     ```bash
     # cd to tmux plugin directory
@@ -236,9 +231,9 @@ To run project locally:
 
 ### Linters & formatters
 
-To keep the files clean we use few program to help us achieve it:
+To keep the files clean, we use a few programs to help us achieve it:
 
-1.  Editorconfig (make sure your editor have it)
+1.  Editorconfig (make sure your editor has it)
 2.  Markdown (prettier/prettierd)
 3.  Shell (shellcheck, shfmt)
 
