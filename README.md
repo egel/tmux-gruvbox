@@ -70,14 +70,13 @@ Hit `prefix + I` to fetch the plugin and source it. Your Tmux should be updated 
 
 ## Tmux version compatibility
 
-Tmux evolves and theme rendering changes between releases. To keep this theme simple and predictable, **each theme major version targets a particular tmux range**. There is
-intentionally **no version switcher inside the theme** - pick the theme version that matches your tmux and pin it. For example, if you are using the latest tmux version, try using also the latest version of the theme.
+Important is to say that Tmux evolves and theme rendering changes between releases. To keep this theme simple and predictable, **each theme major version targets a particular tmux range**. There is intentionally **no version switcher inside the theme** (I do not intend to overcomplicating theme setup) - just pick the theme version that matches your tmux and pin it; or, if you are tend using the latest tmux version, try using also using the latest version of the theme.
 
-| Theme version | Tmux range | Status           |
-| :-----------: | :--------: | :--------------- |
-|     [v1]      | 2.9 - 3.1  | Frozen           |
-|     [v2]      | 3.2 - 3.5  | Current (Frozen) |
-|      v3       |    3.6+    | Latest / planned |
+|  Theme version  | Tmux range | Status           |
+| :-------------: | :--------: | :--------------- |
+| [v1][v1-latest] | 2.9 - 3.1  | Frozen           |
+| [v2][v2-latest] | 3.2 - 3.5  | Current (Frozen) |
+|       v3        |    3.6+    | Latest / planned |
 
 The **latest theme version always targets the most modern tmux**. If a new tmux release breaks rendering, this theme is not meant to be patched to support both - instead a new
 major version is released with the updated range, and the previous one is frozen (with possible bugfixes).
@@ -201,47 +200,14 @@ set -g @tmux-gruvbox-right-status-z '#h #{tmux_mode_indicator}'
 
 ## Development
 
-To run project locally:
-
-1.  Clone the repository to a desired place
-
-    ```bash
-    cd $HOME/projects/
-    git clone ...
-    ```
-
-1.  Create a symlink to the cloned repository (best in the standard [TPM][github-tpm] plugin directory):
-
-    ```bash
-    # cd to tmux plugin directory
-    cd ~/.tmux/plugins/
-
-    # create symlink to cloned repo
-    ln -sf $HOME/projects/tmux-gruvbox/ tmux-gruvbox
-    ```
-
-1.  and in `~/.tmux.conf` set
-
-    ```bash
-    # ~/.tmux.conf
-    set -g @plugin 'egel/tmux-gruvbox'
-    # set desired options...
-    set -g @tmux-gruvbox 'dark'
-    ```
-
-### Linters & formatters
-
-To keep the files clean, we use a few programs to help us achieve it:
-
-1.  Editorconfig (make sure your editor has it)
-2.  Markdown (prettier/prettierd)
-3.  Shell (shellcheck, shfmt)
+See the [Contributing guide][docs-contributing] to learn how to run the project locally and which linters and formatters are used.
 
 ## License
 
 GPLv3 - Maciej Sypień
 
 [docs-migration-guide-from-v1-to-v2]: ./docs/migration-guide-from-v1-to-v2.md
+[docs-contributing]: ./CONTRIBUTING.md
 [github-alacritty]: https://github.com/alacritty/alacritty
 [github-gist-andersevenrud-alacritty-tmux-vim-truecolor]: https://gist.github.com/andersevenrud/015e61af2fd264371032763d4ed965b6
 [github-grovbox]: https://github.com/morhetz/gruvbox
@@ -258,3 +224,5 @@ GPLv3 - Maciej Sypień
 [imgur-img-gruvbox-light256-1x]: https://i.imgur.com/tQsl6LA.png
 [pexcel-1]: https://www.pexels.com/photo/urban-photo-of-an-alley-2411688/
 [pexcel-2]: https://www.pexels.com/photo/lights-hanging-above-the-alley-in-a-city-at-night-27044195/
+[v1-latest]: https://github.com/egel/tmux-gruvbox/releases/tag/v1.1.0
+[v2-latest]: https://github.com/egel/tmux-gruvbox/releases/tag/v2.1.0
